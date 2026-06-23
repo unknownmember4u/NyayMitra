@@ -6,6 +6,8 @@ It bridges the gap between users and verified legal professionals while enabling
 
 ---
 
+<img width="1536" height="1024" alt="NyayMitra" src="https://github.com/user-attachments/assets/8aec42ec-dc52-4588-b5db-032e5414fd2d" />
+
 ## 🚀 Getting Started
 
 ### 1. Prerequisites
