@@ -12,6 +12,7 @@ import RecommendedLawyers from './pages/RecommendedLawyers';
 import Chat from './pages/Chat';
 import CaseDetails from './pages/CaseDetails';
 import AdminDashboard from './pages/AdminDashboard';
+import PhoneMockups from './pages/PhoneMockups';
 
 const ProtectedRoute = ({ children, allowedRoles, adminOnly = false }) => {
   const { currentUser, loading } = useAuth();
@@ -39,6 +40,7 @@ function App() {
           <Navbar />
           <main className="container">
             <Routes>
+              <Route path="/phone-mockups" element={<PhoneMockups />} />
               <Route path="/login" element={<Login />} />
               <Route path="/register" element={<Register />} />
 

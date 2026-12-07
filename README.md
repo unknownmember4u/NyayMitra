@@ -67,6 +67,13 @@ npm run dev
 
 ---
 
+## 📱 Mobile UI Preview
+
+Open `/phone-mockups` while the app is running to view three mobile screen concepts:
+filing a new case, finding a lawyer, and tracking a civil case profile.
+
+---
+
 ## 🧠 Key Features
 
 ### 🤖 AI-Powered Legal Assistant
